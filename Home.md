@@ -1,0 +1,1 @@
+Nobody likes paying for something that’s free, so I’m creating a domain for my friend who’s trying to make a name for himself out there!- That’s what I _would_ be saying if I could manage my class work better..
